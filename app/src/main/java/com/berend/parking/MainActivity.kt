@@ -15,6 +15,7 @@ import androidx.compose.ui.Modifier
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.berend.parking.ui.CarsScreen
 import com.berend.parking.ui.ParkScreen
+import com.berend.parking.ui.systemTypography
 import com.mudita.mmd.ThemeMMD
 
 enum class Screen { Park, Cars }
@@ -23,7 +24,7 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContent {
-            ThemeMMD {
+            ThemeMMD(typography = systemTypography) {
                 ParkApp()
             }
         }
